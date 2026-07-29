@@ -1,0 +1,13 @@
+langchain_community
+langchain-openai
+langchain-text-splitters
+tiktoken
+streamlit
+faiss-cpu
+langchainhub
+langchain-google-genai
+rank_bm25
+langchain-ollama
+sentence-transformers
+
+

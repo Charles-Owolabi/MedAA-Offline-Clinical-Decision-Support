@@ -1,0 +1,162 @@
+Name: models/gemini-2.5-flash
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.5-pro
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.0-flash
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.0-flash-001
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.0-flash-lite-001
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.0-flash-lite
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.5-flash-preview-tts
+Actions: ['countTokens', 'generateContent']
+
+Name: models/gemini-2.5-pro-preview-tts
+Actions: ['countTokens', 'generateContent', 'batchGenerateContent']
+
+Name: models/gemma-4-26b-a4b-it
+Actions: ['generateContent', 'countTokens']
+
+Name: models/gemma-4-31b-it
+Actions: ['generateContent', 'countTokens']
+
+Name: models/gemini-flash-latest
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-flash-lite-latest
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-pro-latest
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.5-flash-lite
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.5-flash-image
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/gemini-3-pro-preview
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-3-flash-preview
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-3.1-pro-preview
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-3.1-pro-preview-customtools
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-3.1-flash-lite-preview
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-3.1-flash-lite
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-3-pro-image-preview
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/gemini-3-pro-image
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/nano-banana-pro-preview
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/gemini-3.1-flash-image-preview
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/gemini-3.1-flash-image
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/gemini-3.1-flash-lite-image
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/gemini-3.5-flash
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-omni-flash-preview
+Actions: ['generateContent', 'countTokens']
+
+Name: models/lyria-3-clip-preview
+Actions: ['generateContent', 'countTokens']
+
+Name: models/lyria-3-pro-preview
+Actions: ['generateContent', 'countTokens']
+
+Name: models/gemini-3.1-flash-tts-preview
+Actions: ['generateContent', 'countTokens', 'batchGenerateContent']
+
+Name: models/gemini-robotics-er-1.5-preview
+Actions: ['generateContent', 'countTokens']
+
+Name: models/gemini-robotics-er-1.6-preview
+Actions: ['generateContent', 'countTokens', 'createCachedContent', 'batchGenerateContent']
+
+Name: models/gemini-2.5-computer-use-preview-10-2025
+Actions: ['generateContent', 'countTokens']
+
+Name: models/antigravity-preview-05-2026
+Actions: ['generateContent', 'countTokens']
+
+Name: models/deep-research-max-preview-04-2026
+Actions: ['generateContent', 'countTokens']
+
+Name: models/deep-research-preview-04-2026
+Actions: ['generateContent', 'countTokens']
+
+Name: models/deep-research-pro-preview-12-2025
+Actions: ['generateContent', 'countTokens']
+
+Name: models/gemini-embedding-001
+Actions: ['embedContent', 'countTextTokens', 'countTokens', 'asyncBatchEmbedContent']
+
+Name: models/gemini-embedding-2-preview
+Actions: ['embedContent', 'countTextTokens', 'countTokens', 'asyncBatchEmbedContent']
+
+Name: models/gemini-embedding-2
+Actions: ['embedContent', 'countTextTokens', 'countTokens', 'asyncBatchEmbedContent']
+
+Name: models/aqa
+Actions: ['generateAnswer']
+
+Name: models/imagen-4.0-generate-001
+Actions: ['predict']
+
+Name: models/imagen-4.0-ultra-generate-001
+Actions: ['predict']
+
+Name: models/imagen-4.0-fast-generate-001
+Actions: ['predict']
+
+Name: models/veo-3.1-generate-preview
+Actions: ['predictLongRunning']
+
+Name: models/veo-3.1-fast-generate-preview
+Actions: ['predictLongRunning']
+
+Name: models/veo-3.1-lite-generate-preview
+Actions: ['predictLongRunning']
+
+Name: models/gemini-2.5-flash-native-audio-latest
+Actions: ['countTokens', 'bidiGenerateContent']
+
+Name: models/gemini-2.5-flash-native-audio-preview-09-2025
+Actions: ['countTokens', 'bidiGenerateContent']
+
+Name: models/gemini-2.5-flash-native-audio-preview-12-2025
+Actions: ['countTokens', 'bidiGenerateContent']
+
+Name: models/gemini-3.1-flash-live-preview
+Actions: ['bidiGenerateContent']
+
+Name: models/gemini-3.5-live-translate-preview
+Actions: ['bidiGenerateContent']
+
