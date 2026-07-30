@@ -9,5 +9,6 @@ langchain-google-genai
 rank_bm25
 langchain-ollama
 sentence-transformers
+torchvision
 
 

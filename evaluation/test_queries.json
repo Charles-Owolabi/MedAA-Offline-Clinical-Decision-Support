@@ -1,0 +1,50 @@
+[
+  {
+    "id": "TC-001",
+    "query": "Immediate management and dosage protocol for a child with severe malaria and convulsions under IMCI guidelines.",
+    "expected_topic": "Pediatric Malaria & Emergency Triage",
+    "priority": "Emergency"
+  },
+  {
+    "id": "TC-002",
+    "query": "First-line ART regimen options and dosage for treatment-naive pregnant women diagnosed with HIV-1.",
+    "expected_topic": "HIV/AIDS Antiretroviral Therapy (PMTCT)",
+    "priority": "Urgent"
+  },
+  {
+    "id": "TC-003",
+    "query": "Postpartum hemorrhage (PPH) prevention and acute administration of Oxytocin / Misoprostol following delivery.",
+    "expected_topic": "Maternal & Postnatal Emergency Care",
+    "priority": "Emergency"
+  },
+  {
+    "id": "TC-004",
+    "query": "Screening algorithms and first-line antiviral treatment indications for Chronic Hepatitis B infection.",
+    "expected_topic": "Viral Hepatitis B Management",
+    "priority": "Routine"
+  },
+  {
+    "id": "TC-005",
+    "query": "Assessment and triage signs of severe pneumonia or respiratory distress in infants under 5 years old.",
+    "expected_topic": "IMCI Pediatric Respiratory Care",
+    "priority": "Emergency"
+  },
+  {
+    "id": "TC-006",
+    "query": "Management protocol for acute hypertensive crisis in pregnancy (Pre-eclampsia and Eclampsia) including Magnesium Sulfate dosing.",
+    "expected_topic": "Obstetric Emergencies & Hypertension",
+    "priority": "Emergency"
+  },
+  {
+    "id": "TC-007",
+    "query": "Syphilis and STI partner notification and treatment protocols for key populations under WHO guidelines.",
+    "expected_topic": "STI Prevention & Key Population Care",
+    "priority": "Routine"
+  },
+  {
+    "id": "TC-008",
+    "query": "Dehydration assessment classification and Plan B oral rehydration salts (ORS) protocol for diarrhea in pediatric patients.",
+    "expected_topic": "IMCI Diarrheal Disease Management",
+    "priority": "Urgent"
+  }
+]
