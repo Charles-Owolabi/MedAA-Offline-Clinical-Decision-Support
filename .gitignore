@@ -24,3 +24,7 @@ Thumbs.db
 
 # Large PDF files exceeding GitHub 100MB limit
 data/pdfs/
+
+# ADTC Challenge Model Weights
+model/
+*.gguf

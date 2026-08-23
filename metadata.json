@@ -1,0 +1,41 @@
+{
+  "team_id": "medaa-clinical-support",
+  "domain": "healthcare_medical",
+  "language_scope": [
+    "en",
+    "yo",
+    "ha"
+  ],
+  "african_alpha_claim": true,
+  "budget_laptop_claim": true,
+  "submitter": {
+    "name": "Charles Owolabi",
+    "email": "ctowolabi@gmail.com",
+    "github_handle": "https://github.com/Charles-Owolabi"
+  },
+  "cross_disciplinary_pairing": {
+    "discipline": "medicine",
+    "load_bearing": true,
+    "description": "Pairing lightweight local language models with a local FAISS database of clinical guidelines to support rural healthcare workers."
+  },
+  "test_prompts": [
+    {
+      "prompt_id": "tp_001",
+      "prompt": "A 4-year-old child presents with a high fever (39 degrees C) and fast breathing (45 breaths per minute) in Nigeria. What guidelines-aligned first-line action and dosage should be considered?"
+    },
+    {
+      "prompt_id": "tp_002",
+      "prompt": "A pregnant woman in labor is experiencing severe vaginal bleeding. What emergency warning signs, triage exits, and immediate referral protocols should be followed?"
+    }
+  ],
+  "model": {
+    "name": "SmolLM2-135M-Instruct-Q4_K_M",
+    "runtime": "llama.cpp",
+    "quantization": "GGUF Q4_K_M",
+    "parameters_estimate": "135M",
+    "packaging": "binary_bundle"
+  },
+  "_runtime": {
+    "model_path": "model/SmolLM2-135M-Instruct-Q4_K_M.gguf"
+  }
+}

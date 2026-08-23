@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.1.0",
+  "profiler_version": "adtc-profiler 0.1.0",
+  "submission": {
+    "team_id": "medaa-clinical-support",
+    "domain": "healthcare_medical",
+    "language_scope": [
+      "en",
+      "yo",
+      "ha"
+    ],
+    "african_alpha_claim": true,
+    "budget_laptop_claim": true,
+    "submitter": {
+      "name": "Charles Owolabi",
+      "email": "ctowolabi@gmail.com",
+      "github_handle": "https://github.com/Charles-Owolabi"
+    },
+    "cross_disciplinary_pairing": {
+      "discipline": "medicine",
+      "load_bearing": true,
+      "description": "Pairing lightweight local language models with a local FAISS database of clinical guidelines to support rural healthcare workers."
+    },
+    "test_prompts": [
+      {
+        "prompt_id": "tp_001",
+        "prompt": "A 4-year-old child presents with a high fever (39 degrees C) and fast breathing (45 breaths per minute) in Nigeria. What guidelines-aligned first-line action and dosage should be considered?"
+      },
+      {
+        "prompt_id": "tp_002",
+        "prompt": "A pregnant woman in labor is experiencing severe vaginal bleeding. What emergency warning signs, triage exits, and immediate referral protocols should be followed?"
+      }
+    ],
+    "model": {
+      "name": "SmolLM2-135M-Instruct-Q4_K_M",
+      "runtime": "llama.cpp",
+      "quantization": "GGUF Q4_K_M",
+      "parameters_estimate": "135M",
+      "packaging": "binary_bundle"
+    }
+  },
+  "environment": {
+    "measured_on": "participant_laptop",
+    "cpu_model": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "ram_gb": 8,
+    "gpu": "none",
+    "os": "Windows-11-10.0.26200-SP0"
+  },
+  "throughput": {
+    "tokens_per_second_generation": 52.76,
+    "first_token_latency_ms": 3290.38,
+    "prompt_tokens": 512,
+    "generated_tokens": 128
+  },
+  "memory": {
+    "peak_rss_mb": 347.59,
+    "steady_state_rss_mb": 298.55,
+    "peak_vms_mb": 361.71
+  },
+  "accuracy": [],
+  "cpu_thermal": {
+    "cpu_percent_p99": 100.0,
+    "core_temp_c_peak": null,
+    "throttled": false
+  },
+  "reproducibility": {
+    "git_commit_sha": "606b706c33d8",
+    "docker_image_digest": "unknown",
+    "random_seed": 42
+  },
+  "model_info": {
+    "params_count": 134515008,
+    "context_length": 8192,
+    "architecture": "llama",
+    "claimed_params_estimate": "135M",
+    "params_match": true
+  }
+}
